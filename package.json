@@ -50,6 +50,7 @@
     "typescript": "^5"
   },
   "overrides": {
-    "zod": "^4.6.6"
+    "zod": "^4.6.6",
+    "effect": "^3.22.6"
   }
 }
