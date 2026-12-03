@@ -14,7 +14,7 @@
     "@napi-rs/canvas": "^1.0.2",
     "@prisma/adapter-pg": "^7.8.0",
     "@prisma/client": "^7.8.0",
-    "@serwist/next": "^9.5.11",
+    "@serwist/next": "^9.6.0",
     "bcryptjs": "^3.0.3",
     "dotenv": "^17.4.2",
     "jose": "^6.2.3",
@@ -34,7 +34,7 @@
     "web-push": "^3.6.7"
   },
   "devDependencies": {
-    "@serwist/cli": "^9.5.11",
+    "@serwist/cli": "^9.6.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/node-cron": "^3.0.11",
